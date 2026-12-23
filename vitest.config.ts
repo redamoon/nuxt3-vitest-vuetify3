@@ -2,8 +2,10 @@ import { defineConfig } from 'vitest/config'
 import vue from '@vitejs/plugin-vue'
 import AutoImport from 'unplugin-auto-import/vite'
 import Components from 'unplugin-vue-components/vite'
-import path from 'path'
+import path from 'node:path'
 import vuetify from 'vite-plugin-vuetify'
+
+const rootDir = import.meta.dirname
 
 export default defineConfig({
   plugins: [
@@ -20,7 +22,7 @@ export default defineConfig({
   ],
   resolve: {
     alias: {
-      '~': path.resolve(__dirname, './'),
+      '~': path.resolve(rootDir, './'),
     },
   },
   test: {
@@ -31,6 +33,6 @@ export default defineConfig({
         inline: ['vuetify'],
       },
     },
-    setupFiles: path.resolve(__dirname, './test/setup.ts'),
+    setupFiles: path.resolve(rootDir, './test/setup.ts'),
   },
 })
