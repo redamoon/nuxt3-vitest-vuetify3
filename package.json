@@ -29,8 +29,8 @@
     "vuetify": "^3.13.8"
   },
   "overrides": {
-    "tar": "^8.1.12",
-    "minimatch": "^11.0.22",
+    "tar": "^8.2.1",
+    "minimatch": "^11.0.25",
     "glob": "^14.0.6",
     "editorconfig": "^4.0.3",
     "readdir-glob": "^4.0.1"
